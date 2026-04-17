@@ -1,0 +1,39 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <string.h>
+char *reverse(char *str)
+{
+    int size = strlen(str);
+    char *start = str;
+    //char *end = str + strlen(str) - 1;
+    char *end= str;
+    while(*end!='\0'){
+
+          end++;
+    }
+    end--;
+
+
+    for (int i = 0; i < size / 2; i++)
+    {
+        char temp = *start;
+        *start = *end;
+        *end = temp;
+        start++;
+        end--;
+    }
+    return str;
+}
+int main()
+{
+    char str[100];
+    printf("enter a word:");
+
+    scanf("%s", str);
+    printf("%s\n", str);
+
+    reverse(str);
+    printf("The reveresed string is %s\n", str);
+
+    return 0;
+}

@@ -1,0 +1,20 @@
+# Define the item structure
+class Item:
+    def __init__(self, id, name, price, quantity, unit):
+        self.id = id
+        self.name = name
+        self.price = price
+        self.quantity = quantity
+        self.unit = unit
+
+# Create the list of items
+items = [
+    Item(1, "Bhakri", 20, 2, "pcs"),
+    Item(2, "Aloo panner", 70, 250, "mg"),
+    Item(3, "Kanda poha", 40, 100, "mg"),
+    Item(4, "Chai", 10, 1, "Cup")
+]
+
+# Loop through the items and print details
+for item in items:
+    print(f"{item.id}: Name: {item.name}, Price: ₹ {item.price:.2f}, Quantity: {item.quantity} {item.unit}")

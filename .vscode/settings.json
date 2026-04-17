@@ -1,0 +1,10 @@
+{
+    "files.associations": {
+        "01_01_PROB.C": "cpp",
+        "08_14_Pr06.C": "cpp",
+        "stdlib.h": "c",
+        "stdio.h": "c"
+    },
+    "C_Cpp.errorSquiggles": "enabledIfIncludesResolve",
+    "files.autoSaveWhenNoErrors": true
+}

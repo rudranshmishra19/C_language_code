@@ -1,0 +1,5 @@
+asp.net is the framework for building web application developed by microsoft.an asp.net application is a software program that uses this framework to create dynamic ,interative and data driven websites or web services .here are some key components and features of asp.net 
+
+webforms -webforms is a part of asp.net that enable the creation of webpages 
+using a model simlilaer to window forms .it abstracts much of the cop;esity of webdevelopment by allowing developers to create web pages with a design oriented approach .
+mvc (model view controller ) = asp.net mvc is an architeuctural pattern that encourages sepration of conecrns in web applocations .it provides a structural way to build
